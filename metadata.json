@@ -1,0 +1,6 @@
+{
+  "name": "TravelGPT-X",
+  "description": "Autonomous AI Travel Intelligence System designed to engineer the ultimate, hyper-personalized, end-to-end travel experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
